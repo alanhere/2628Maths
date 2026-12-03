@@ -178,3 +178,10 @@ homework: do question 1-8. skip question 2
 photos: 2026-11-26-1.jpg
 hidehomework: yes
 video: Using the Quadratic formula | https://www.youtube.com/watch?v=522V7v8Y1fQ
+
+date: 2026-12-03
+title: Point of intersection of line and circle.
+topic: Algebra
+summary: We looked at finding the point of intersection between a circle and a line. We used the easy hard easy method to solve.
+photos: 2026-12-03-1.jpg
+video: Easy hard easy method | https://www.youtube.com/watch?v=SW5QlSlGBKc
