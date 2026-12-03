@@ -161,3 +161,11 @@ homework: Page 229 Questions 4 to 7.
 photos: 2026-11-24-1.jpg, 2026-11-24-2.jpg, 2026-11-24-3.jpg
 hidehomework: yes
 video: Determine the two points | https://www.youtube.com/watch?v=wCjr7KVxU1A
+
+date: 2026-11-25
+title: Point of Intersection
+topic: Coordinate Geometry
+summary: Today we looked at finding the point of intersection of lines.
+homework: go through your exam paper and the solutions and identify where you made mistakes and make a note of them. If you've any questions on the test, don't hesitate in asking them tomorrow or Friday,
+photos: 2026-11-25-1.jpg
+hidehomework: yes
