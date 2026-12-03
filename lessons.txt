@@ -185,3 +185,11 @@ topic: Algebra
 summary: We looked at finding the point of intersection between a circle and a line. We used the easy hard easy method to solve.
 photos: 2026-12-03-1.jpg
 video: Easy hard easy method | https://www.youtube.com/watch?v=SW5QlSlGBKc
+
+date: 2026-12-02
+title: Radius and centre of Circles
+topic: the Circle
+summary: We looked at the two equations for a circle and using the equations, determined what the centre and radius were for each circle.
+homework: Page 363 questions 6 to 13
+hidehomework: yes
+video: Equation of a circle | https://www.youtube.com/watch?v=wevlcglqJDw
