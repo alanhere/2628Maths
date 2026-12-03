@@ -169,3 +169,12 @@ summary: Today we looked at finding the point of intersection of lines.
 homework: go through your exam paper and the solutions and identify where you made mistakes and make a note of them. If you've any questions on the test, don't hesitate in asking them tomorrow or Friday,
 photos: 2026-11-25-1.jpg
 hidehomework: yes
+
+date: 2026-11-26
+title: Quadratic Formula
+topic: Algebra
+summary: We utilised the quadratic formula to solve quadratic equations.
+homework: do question 1-8. skip question 2
+photos: 2026-11-26-1.jpg
+hidehomework: yes
+video: Using the Quadratic formula | https://www.youtube.com/watch?v=522V7v8Y1fQ
