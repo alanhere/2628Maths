@@ -193,3 +193,12 @@ summary: We looked at the two equations for a circle and using the equations, de
 homework: Page 363 questions 6 to 13
 hidehomework: yes
 video: Equation of a circle | https://www.youtube.com/watch?v=wevlcglqJDw
+
+date: 2026-12-03
+title: Determine if point on a circle
+topic: the Circle
+summary: 1) We looked at the three scenarios to determine if a point was inside, outside or on a circle. 2) We looked a a situation of finding the radius when there was a number in front of the x^2 and Y^2 eg ( 4x^2 + 4y^2 = 16)
+homework: Page 360, Questions 1 2 and 5.
+photos: 2026-12-03-2.jpg, 2026-12-03-3.jpg
+hidehomework: yes
+video: points on a circle method | https://www.youtube.com/watch?v=taIj7X34DZU
