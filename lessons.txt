@@ -202,3 +202,12 @@ homework: Page 360, Questions 1 2 and 5.
 photos: 2026-12-03-2.jpg, 2026-12-03-3.jpg
 hidehomework: yes
 video: points on a circle method | https://www.youtube.com/watch?v=taIj7X34DZU
+
+date: 2026-12-15
+title: Intersection of the Line and the circle
+topic: the Circle
+summary: Today we looked at finding the coordinates of a line intersecting a circle. We utilised the Easy/Hard/Easy technique.
+homework: From the book, do questions 1 Page 366
+photos: 2026-12-15-1.jpg
+hidehomework: yes
+video: Intersection of circle and line | https://www.youtube.com/watch?v=2dMQRxYd0w4
