@@ -211,3 +211,12 @@ homework: From the book, do questions 1 Page 366
 photos: 2026-12-15-1.jpg
 hidehomework: yes
 video: Intersection of circle and line | https://www.youtube.com/watch?v=2dMQRxYd0w4
+
+date: 2026-12-16
+title: Equation of a tangent to a circle
+topic: the Circle
+summary: Today 1) we solved a line and circle intersection where the solution was one set of coordinates and named the line that intersects the circle at one point the target. 2) we found the equation of the the target to the circle. Note in the video help below, the word gradient is used instead of slope.
+homework: Finish the 3 questions started in class.
+photos: 2026-12-16-1.jpg, 2026-12-16-2.jpg
+hidehomework: yes
+video: equation of tangent to circle | https://youtu.be/NHrb8N9oAUY?si=4k0ip9j5AjoH90un
