@@ -31,3 +31,9 @@ test: Factorisation | https://drive.google.com/file/d/19a-jI_rebGCd7kBUA23qtUJQx
 solutions : https://drive.google.com/file/d/1bDnFcVbjD-B7WbuoTjGh5OwJByodOakd/view?usp=share_link
 about: Highest common factor, grouping,difference of two squares and trinomials (quadratics)
 
+date: 2026-11-19
+title: November Exam
+topic: All
+test: November Exam | https://drive.google.com/file/d/1rLN8i9EaB10BOutgOiVMkZo--0ssghic/view?usp=sharing
+solutions : https://drive.google.com/file/d/1EK79kUSt3XIizGbMO9YDHhpAR1fOYriU/view?usp=share_link
+about: 2026 November OL exam
