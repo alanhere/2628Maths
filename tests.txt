@@ -33,7 +33,7 @@ about: Highest common factor, grouping,difference of two squares and trinomials 
 
 date: 2026-11-19
 title: November Exam
-topic: All
+topic: Algebra,algebra 1 and Coordinate geometry 
 test: November Exam | https://drive.google.com/file/d/1rLN8i9EaB10BOutgOiVMkZo--0ssghic/view?usp=sharing
 solutions : https://drive.google.com/file/d/1EK79kUSt3XIizGbMO9YDHhpAR1fOYriU/view?usp=share_link
 about: 2026 November OL exam
