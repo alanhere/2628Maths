@@ -102,9 +102,6 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--tint);border:1.5
     <input type="text" id="hwdesc" autocomplete="off">
     <label for="hwlink">Link to today’s homework <span class="hint">Google Drive share link</span></label>
     <input type="text" id="hwlink" autocomplete="off">
-    <label for="solutions">Link to last night’s solutions <span class="hint">can be added later</span></label>
-    <input type="text" id="solutions" autocomplete="off">
-    <label class="check"><input type="checkbox" id="hidehw"><span>Hide the “Last night’s homework” box on this lesson</span></label>
   </div>
 
   <div class="card">
@@ -404,8 +401,6 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--tint);border:1.5
     if (hd && hl) L.push("homework: " + hd + " | " + hl); else if (hd || hl) L.push("homework: " + (hl || hd));
     boards.forEach(function (b) { L.push("board: " + b); });
     if (photos.length) L.push("photos: " + photos.join(", "));
-    if (one($("solutions").value)) L.push("solutions: " + one($("solutions").value));
-    if ($("hidehw").checked) L.push("hidehomework: yes");
     Array.prototype.slice.call(document.querySelectorAll(".vid")).map(function (i) { return one(i.value); }).filter(Boolean).slice(0, 3)
       .forEach(function (v) { L.push("video: " + v); });
     if (one($("exitquiz").value)) L.push("exitquiz: " + one($("exitquiz").value));
@@ -471,8 +466,8 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--tint);border:1.5
   $("another").addEventListener("click", function () { resetForm(); $("done").hidden = true; $("connectCard").hidden = false; $("form").hidden = false; checkDupe(); });
 
   function resetForm() {
-    ["title", "summary", "hwdesc", "hwlink", "solutions", "exitquiz"].forEach(function (i) { $(i).value = ""; });
-    $("hidehw").checked = false; topicTouched = false;
+    ["title", "summary", "hwdesc", "hwlink", "exitquiz"].forEach(function (i) { $(i).value = ""; });
+    topicTouched = false;
     $("date").value = today();
     $("vids").innerHTML = ""; vidCount = 0; $("addvid").hidden = false; addVideo();
     files = []; drawThumbs(); show($("err"), ""); $("fileStatus").textContent = ""; $("progress").textContent = "";

@@ -206,21 +206,7 @@
       var sm = all(it, "summary");
       if (sm.length) h += blk("What we did in class", paras(sm));
 
-      /* 2. Last night's homework: what it was, and a Solutions button */
-      var sol = first(it, "solutions"), s = "";
-      var pw = prev ? split2(first(prev, "homework") || "") : null;
-      var pwText = pw && pw.text ? pw.text : "";
-      if (!prev) {
-        s = '<p class="sub">No homework was set before this lesson.</p>';
-      } else {
-        if (pwText) s += "<p>" + esc(pwText) + "</p>";
-        s += '<p class="sub">Homework set on ' + esc(day(prev.date)) + ".</p>";
-        if (sol) { var sl = split2(sol); s += '<a class="btn main" href="' + esc(sl.url || sol) + '" target="_blank" rel="noopener">Solutions</a>'; }
-        else s += '<p class="sub">Solutions will be added soon.</p>';
-      }
-      h += blk("Last night’s homework", s);
-
-      /* 3. Images from the board */
+      /* 2. Images from the board */
       var ph = csv(it, "photos"), bd = all(it, "board"), bh = "";
       if (bd.length) {
         bh += '<div class="actions">' + bd.map(function (b, i) {
